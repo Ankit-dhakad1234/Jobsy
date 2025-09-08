@@ -14,6 +14,9 @@ import AdminJobs from "./components/admin/AdminJobs";
 import PostJob from './components/admin/PostJob'
 import Applicants from './components/admin/Applicants'
 import ProtectedRoute from './components/admin/ProtectedRoute'
+import AboutUs from './components/About'
+import PrivacyPolicy from './components/Privacy'
+import ContactUs from './components/ContactUs'
 
 
 const appRouter = createBrowserRouter([
@@ -44,6 +47,19 @@ const appRouter = createBrowserRouter([
   {
     path: "/profile",
     element: <Profile />
+  },
+  {
+    path: "/about",
+    element : <AboutUs/>
+
+  },
+  {
+    path:"/privacy",
+    element : <PrivacyPolicy/>
+  },
+  {
+    path:"/contact",
+    element : <ContactUs/>
   },
   // admin ke liye yha se start hoga
   {
